@@ -1,7 +1,15 @@
+
 # compiled output
 /dist
 /node_modules
 /build
+=======
+# Nestjs specific
+/dist
+/node_modules
+/build
+/tmp
+>>>>>>> b1702dad603a05e71be59b59b930fabf1e78b8f5
 
 # Logs
 logs
@@ -11,6 +19,7 @@ pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
+
 
 # OS
 .DS_Store
@@ -42,9 +51,16 @@ lerna-debug.log*
 .env.production.local
 .env.local
 
+# dotenv environment variable files
+.env
+.env.development
+.env.test
+.env.production
+
 # temp directory
 .temp
 .tmp
+
 
 # Runtime data
 pids
@@ -54,3 +70,5 @@ pids
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+=======
+
